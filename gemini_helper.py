@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 import google.generativeai as genai
 load_dotenv()
 genai.configure(
-    api_key=os.getenv("AQ.Ab8RN6L0X1hANU4Ko3a9W-6AYdXf8HUuGFaJc3k7CSjky8jTZA")
+    api_key=os.getenv("GEMINI_API_KEY")
 )
 model = genai.GenerativeModel("gemini-3.5-flash")
 
