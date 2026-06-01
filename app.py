@@ -63,7 +63,11 @@ if uploaded_file and job_description:
         # Resume Preview
         st.subheader("Resume Preview")
 
-        st.write(resume_text[:1000])
+        if resume_text:
+            st.write(resume_text[:1000])
+        else:
+            st.warning(
+        "No text could be extracted from the PDF.")
 
         # Gemini Feedback
         st.subheader("AI Resume Feedback")
